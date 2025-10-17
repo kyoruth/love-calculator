@@ -17,21 +17,22 @@ This is a fun beginner-friendly project that uses basic Python concepts like loo
    python love_calculator.py
 
 
-Enter the man name: Jack Bauer
-Enter the woman name: Angela Yu
+Enter the man name: cid kagenou
+Enter the woman name: alexia midgar
 
-T occurs 0 times
+T occurs 1 times
 R occurs 1 times
-U occurs 2 times
+U occurs 1 times
 E occurs 2 times
 
 total : 5
 
 L occurs 1 times
-O occurs 0 times
+O occurs 1 times
 V occurs 0 times
 E occurs 2 times
 
-total : 3
+total : 4
 
-love_score = 53
+love_score = 54
+
